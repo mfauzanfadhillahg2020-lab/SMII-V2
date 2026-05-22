@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-bg-dark-primary: #0B0E14;
+  --color-bg-dark-panel: #161B22;
+  --color-bg-dark-header: #0d1117;
+  --color-bg-dark-deep: #010409;
+  --color-border-dark: #30363D;
+  --color-gold-accent: #C29E5E;
+  --color-gold-trans: #C29E5E15;
+  --color-gold-trans-heavy: #C29E5E30;
+}
+
+html, body, #root {
+  font-family: var(--font-sans);
+  height: 100%;
+  background-color: #0B0E14;
+  color: #E6EDF3;
+}
+
+/* Custom modern scrollbar for evaluation items */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #30363D;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #C29E5E;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

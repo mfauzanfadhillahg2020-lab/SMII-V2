@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sistem Manajemen Informasi IEPK",
+  "description": "Sistem Manajemen Informasi IEPK dengan Profil SDM dan Indeks Efektivitas Pengendalian Korupsi (IEPK) di Provinsi Papua Tengah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
